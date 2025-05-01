@@ -34,3 +34,5 @@ If everything went well you should see the following response:
   "path": "/import"
 }
 ```
+
+Make sure to remove the `ALLOW_IMPORT` environment variable to prevent new imports of data
