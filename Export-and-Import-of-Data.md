@@ -1,3 +1,7 @@
+# Requirement
+
+For the export and import to work as expected, please make sure you use the same `SALT` environment variable when you import the data
+
 # Export
 
 Data is exported automatically on application startup then on a daily basis afterwards.
