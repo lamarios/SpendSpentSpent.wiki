@@ -19,7 +19,7 @@ On application startup, the logs will print an import password, search for `Impo
 
 ```shell
 curl --request POST \
-  --url https://sss.ftpix.com/import \
+  --url https://<your instance url>/import \
   --header 'authorization: <importPassword>' \
   --header 'content-type: multipart/form-data' \
   --form file=@<path to your json exported file>
