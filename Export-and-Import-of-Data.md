@@ -22,7 +22,7 @@ curl --request POST \
   --url https://<your instance url>/import \
   --header 'authorization: <importPassword>' \
   --header 'content-type: multipart/form-data' \
-  --form file=@<path to your json exported file>
+  --form file=@<full path to your json exported file>
 ```
 
 If everything went well you should see the following response:
