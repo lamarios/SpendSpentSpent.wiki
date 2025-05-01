@@ -1,3 +1,15 @@
+# Export
+
+Data is exported automatically on application startup then on a daily basis afterwards.
+The path of the file depends on your setup.
+
+## Default docker setup
+
+If you use the default docker set up without overriding the DB_PATH environment variable, the file will be located in the volume `/config`.
+
+## Overwritten DB_PATH
+
+If the `DB_PATH` you set is just a folder path, the backup should be located within this folder. If the `DB_PATH` you provided is a JDBC url, then the backup file will be next to the app executable, for a Docker setup it mean in `/app/` of the container.
 
 # Import
 
